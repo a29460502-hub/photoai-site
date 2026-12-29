@@ -1,0 +1,6 @@
+:root{color-scheme:light dark}
+body{font-family:system-ui,-apple-system,"Segoe UI","Microsoft JhengHei",sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.7;color:#222;background:#fff}
+@media (prefers-color-scheme:dark){body{color:#e6e6e6;background:#141518}a{color:#8ab4ff}}
+header{display:flex;gap:16px;align-items:center}header img{width:64px;height:64px;border-radius:14px}
+h1{margin:0;font-size:28px}h2{margin-top:32px;font-size:20px}.muted{color:#888;font-size:14px}
+nav{margin:18px 0 8px;display:flex;gap:18px;flex-wrap:wrap}footer{margin:48px 0 20px;color:#888;font-size:13px}
